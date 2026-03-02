@@ -10,16 +10,23 @@ TEMPLATE:
     format: AndroidXml
     codeMap:
       be-tarask: b+be+tarask
+      cdo-hant: b+cdo+Hant
+      cdo-latn: cdo
       en-gb: en-rGB
       he: iw
       hif-latn: b+hif+Latn
       id: in
       kk-cyrl: b+kk+Cyrl
+      ks-arab: ks
       ko-kp: ko-rKP
       ku-latn: ku
       ms-arab: b+ms+Arab
+      nan-hant: b+nan+Hant
+      nan-latn-pehoeji: nan
+      nan-latn-tailo: b+nan+Latn+tailo
       nds-nl: b+nds+NL
       pt-br: pt-rBR
+      pcm: pcm-rNG
       qqq: qq
       roa-tara: b+roa+tara
       sh-cyrl: b+sh+Cyrl
@@ -28,10 +35,14 @@ TEMPLATE:
       sr-ec: sr
       sr-el: b+sr+Latn
       tg-cyrl: b+tg+Cyrl
+      tt-cyrl: b+tt+Cyrl
       ug-arab: ug
+      wuu-hans: wuu
       yi: ji
+      yue-hant: yue
       zh-hans: zh
-      zh-hant: zh-rTW
+      zh-hant: b+zh+Hant
+      zh-hk: b+zh+Hant+HK
 
   MANGLER:
     class: StringMatcher
