@@ -19,6 +19,72 @@ FILES:
   sourcePattern: "%GROUPROOT%/kiwix-papers/locales/%CODE%.json"
   nestingSeparator: .
 
+LANGUAGES:
+  # Kiwix uses only these languages for now.
+  # See https://translatewiki.net/wiki/Support#c-Benoit74-20261027134600-Configure_Kiwix_projects
+  include:
+    - af
+    - ale
+    - ang
+    - ar
+    - bg
+    - br
+    - brx
+    - ca
+    - ceb
+    - cs
+    - csb
+    - cy
+    - da
+    - de
+    - el
+    - eo
+    - es
+    - et
+    - fa
+    - fi
+    - fr
+    - fur
+    - fy
+    - ga
+    - gd
+    - gl
+    - grc
+    - he
+    - hu
+    - ia
+    - ike-cans
+    - ike-latn
+    - ilo
+    - is
+    - it
+    - ja
+    - ko
+    - la
+    - lt
+    - mi
+    - nah
+    - nap
+    - nb
+    - nl
+    - nv
+    - oc
+    - pl
+    - pt
+    - qqq
+    - ro
+    - ru
+    - sa
+    - sl
+    - sr-ec
+    - sr-el
+    - sv
+    - te
+    - tl
+    - yi
+    - zh-hans
+    - zh-hant
+
 MANGLER:
   class: StringMatcher
   prefix: kiwix-gutenberg-

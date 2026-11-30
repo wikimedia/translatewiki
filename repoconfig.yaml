@@ -201,7 +201,13 @@ intuition:
       url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/labs/tools/intuition
 
 kiwix:
-  group: kiwix-*
+  group:
+    - kiwix-android-*
+    - kiwix-apple
+    - kiwix-desktop
+    - kiwix-mwoffliner
+    - kiwix-phet
+    - kiwix-serve
   repos:
     kiwix-android:
       type: github
@@ -227,12 +233,6 @@ kiwix:
       pull-branch: translatewiki
       url: https://github.com/openzim/mwoffliner.git
       url|export: git@github.com:openzim/mwoffliner.git
-    kiwix-papers:
-      type: github
-      branch: main
-      pull-branch: translatewiki
-      url: https://github.com/openzim/papers.git
-      url|export: git@github.com:openzim/papers.git
     kiwix-serve:
       type: github
       branch: main
@@ -245,6 +245,24 @@ kiwix:
       pull-branch: translatewiki
       url: https://github.com/openzim/phet.git
       url|export: git@github.com:openzim/phet.git
+
+# Kiwix asks to export only languages with more than 80% of the messages translated.
+# See https://translatewiki.net/wiki/Support#c-Benoit74-20261027134600-Configure_Kiwix_projects
+kiwix-papers:
+  group: kiwix-papers
+  export-threshold: 80
+  repos:
+    kiwix-papers:
+      type: github
+      branch: main
+      pull-branch: translatewiki
+      url: https://github.com/openzim/papers.git
+      url|export: git@github.com:openzim/papers.git
+
+kiwix-zimit-frontend:
+  group: kiwix-zimit-frontend
+  export-threshold: 80
+  repos:
     kiwix-zimit-frontend:
       type: github
       branch: main
