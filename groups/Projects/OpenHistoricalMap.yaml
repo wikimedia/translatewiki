@@ -165,7 +165,7 @@ BASIC:
 
 FILES:
   format: Json
-  sourcePattern: "%GROUPROOT%/ohm-overpass-turbo/locales/%CODE%.json"
+  sourcePattern: "%GROUPROOT%/ohm-overpass-turbo/locales/overrides/%CODE%.json"
   codeMap:
     be-tarask: be-Tarask
     en-gb: en-GB
