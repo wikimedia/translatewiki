@@ -35,6 +35,34 @@ class base (
     ensure => 'present',
   })
 
+  file { '/etc/apt/apt.conf.d/52translatewiki-unattended-upgrades':
+    ensure  => file,
+    owner   => 'root',
+    group   => 'root',
+    mode    => '0644',
+    source  => 'puppet:///modules/base/52translatewiki-unattended-upgrades',
+    require => Package['unattended-upgrades'],
+  }
+
+  # Refresh the package lists before each scheduled upgrade run.
+  $apt_timer_schedules = {
+    'apt-daily.timer'         => '*-*-* 00,06,12,18:00:00',
+    'apt-daily-upgrade.timer' => '*-*-* 00,06,12,18:15:00',
+  }
+  $apt_timer_schedules.each |$timer, $schedule| {
+    systemd::dropin_file { "translatewiki-${timer}.conf":
+      unit    => $timer,
+      content => "# managed by puppet\n[Timer]\nOnCalendar=\nOnCalendar=${schedule}\nRandomizedDelaySec=5m\n",
+      require => File['/etc/apt/apt.conf.d/52translatewiki-unattended-upgrades'],
+    }
+
+    service { $timer:
+      ensure   => running,
+      enable   => true,
+      provider => systemd,
+    }
+  }
+
   host { $domain:
     ip => [
       '127.0.0.1',
