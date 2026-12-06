@@ -58,8 +58,8 @@ class base (
     ensure => directory,
   }
 
-  file { '/etc/default/locale':
-    content => 'LANG="en_US.UTF-8"',
+  file { '/etc/locale.conf':
+    content => "LANG=en_US.UTF-8\n",
   }
 
   file { '/etc/systemd/journald.conf.d/':
