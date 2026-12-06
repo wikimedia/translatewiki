@@ -21,6 +21,7 @@ mariadb::innodb_buffer_pool_size: '20G'
 mailer::domain: translatewiki.net
 # https://github.com/lvicainne/puppet-opendkim/commit/a3b9ccb04d92267832ea853b68101e0d3b910acb
 opendkim::autorestart: true
+opendkim::rundir_mode: '0750'
 opendkim::socket: 'inet:8891@127.0.0.1'
 opendkim::trusted_hosts:
     - '::1'
