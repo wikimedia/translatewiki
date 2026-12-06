@@ -1180,12 +1180,14 @@ TAGS:
     - mirahezemagic-custom-miraheze-donatepage
     - mirahezemagic-custom-extensions-api
     - mirahezemagic-custom-shared-repo-name-mirahezecommons
+    - mirahezemagic-custom-userprofilev2-*-name
   ignored:
     - mirahezemagic-custom-termsofservicepage
     - mirahezemagic-custom-grouppage-*
     - mirahezemagic-custom-sitesupport
     - mirahezemagic-custom-sitesupport-url
     - mirahezemagic-custom-tooltip-n-sitesupport
+    - mirahezemagic-custom-userprofilev2-*-placeholder
 
 ---
 BASIC:
