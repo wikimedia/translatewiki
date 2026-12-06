@@ -116,17 +116,14 @@ users::users:
   siebrand:
     uid: 1000
     groups: [ betawiki, www-shared, l10n-bot, sysadmin ]
-    purge_ssh_keys: true
     comment: Siebrand Mazeland
   nike:
     uid: 1001
     groups: [ betawiki, www-shared, l10n-bot, sysadmin ]
-    purge_ssh_keys: true
     comment: Niklas Laxström
   betawiki:
     uid: 1002
     groups: [ betawiki, www-shared ]
-    purge_ssh_keys: true
     comment: Maintenance Account
   reedy:
     uid: 1004
@@ -139,7 +136,6 @@ users::users:
   amir:
     uid: 1011
     groups: [ betawiki, www-shared, l10n-bot ]
-    purge_ssh_keys: true
     comment: Amir Aharoni
   kartik:
     uid: 1018
@@ -157,17 +153,14 @@ users::users:
   abi:
     uid: 1024
     groups: [ betawiki, www-shared, l10n-bot, sysadmin ]
-    purge_ssh_keys: true
     comment: Abijeet Patro
   nikg:
     uid: 1025
     groups: [ betawiki, www-shared ]
-    purge_ssh_keys: true
     comment: Nik Gkountas
   jhsoby:
     uid: 1028
     groups: [ betawiki, www-shared ]
-    purge_ssh_keys: true
     comment: Jon Harald Søby
 
 users::ssh_keys:

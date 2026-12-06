@@ -11,8 +11,9 @@ class sshd {
   })
 
   file { '/etc/ssh/sshd_config':
-    source => 'puppet:///modules/sshd/sshd_config',
-    notify => Service['sshd'],
+    source  => 'puppet:///modules/sshd/sshd_config',
+    require => Class['users'],
+    notify  => Service['sshd'],
   }
 
   service { 'sshd':

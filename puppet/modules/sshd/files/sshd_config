@@ -3,6 +3,7 @@ Protocol 2
 PermitRootLogin no
 PasswordAuthentication no
 KbdInteractiveAuthentication no
+AuthorizedKeysFile /etc/ssh/authorized_keys/%u
 PrintMotd no
 UsePAM yes
 AcceptEnv LANG LC_*
