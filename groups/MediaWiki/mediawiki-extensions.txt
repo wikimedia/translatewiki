@@ -4010,6 +4010,7 @@ ignored = tag-mw-private-vandalism-no-further-action-helppage, tag-mw-private-va
 ignored = tag-mw-private-link-spam-helppage, tag-mw-private-link-spam-false-positive-helppage
 ignored = tag-mw-private-link-spam-no-further-action-helppage
 optional = wikimediaantiabuse-special-abuse-review-tab-count-capped
+optional = wikimediaantiabuse-special-abuse-review-flag-count
 
 Wikimedia Anti Abuse - API
 id = ext-wikimediaantiabuse-api
