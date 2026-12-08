@@ -1955,3 +1955,18 @@ BASIC:
 FILES:
   format: Json
   sourcePattern: "%GROUPROOT%/mwgithub/mywikis/NamespaceManager/i18n/%CODE%.json"
+
+---
+BASIC:
+  id: mwgithubskin-medik
+  label: Medik
+  description: "{{Special:MyLanguage/MediaWiki:Medik-desc/en}}"
+  support:
+    url: https://github.com/wikiskripta/Medik/issues/new
+    params:
+      title: Translation issue with message %MESSAGE%
+      body: "\n\nURL: %MESSAGE_URL%"
+
+FILES:
+  format: Json
+  sourcePattern: "%GROUPROOT%/mwgithub/wikiskripta/Medik/i18n/%CODE%.json"

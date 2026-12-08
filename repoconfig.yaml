@@ -954,6 +954,10 @@ mwgithub:
       branch: main
       url: https://github.com/Universal-Omega/SimpleTooltip.git
       url|export: git@github.com:Universal-Omega/SimpleTooltip.git
+    mwgithub/wikiskripta/Medik:
+      type: github
+      url: https://github.com/wikiskripta/Medik.git
+      url|export: git@github.com:wikiskripta/Medik.git
 
 mwgitlab:
   always-export-languages:
