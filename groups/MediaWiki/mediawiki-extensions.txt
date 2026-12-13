@@ -2751,6 +2751,7 @@ magicfile = PrivatePageProtection/PrivatePageProtection.i18n.magic.php
 descmsg = privatepp-desc
 
 Produnto
+optional = produnto-dashboard-deployment-label
 
 Report Incident
 ignored = reportincident-notification-message-body
