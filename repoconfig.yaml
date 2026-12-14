@@ -155,6 +155,12 @@ etherpad-lite:
       branch: main
       url: https://github.com/ether/ep_who_did_what.git
       url|export: git@github.com:ether/ep_who_did_what.git
+    ether/etherpad-integration-for-nextcloud:
+      type: github
+      branch: main
+      pull-branch: translatewiki
+      url: https://github.com/ether/etherpad-integration-for-nextcloud.git
+      url|export: git@github.com:ether/etherpad-integration-for-nextcloud.git
 
 freecol:
   group: out-freecol
