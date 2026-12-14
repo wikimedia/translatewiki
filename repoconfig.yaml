@@ -1383,6 +1383,7 @@ wikimedia-misc-tools:
     - signit
     - starterkit
     - svgtranslate
+    - tacp
     - twinkle-core
     - video2commons
     - web2cit-translation-server
@@ -1561,6 +1562,12 @@ wikimedia-misc-tools:
       branch: main
       url: https://gitlab.wikimedia.org/toolforge-repos/svgtranslate.git
       url|export: git@gitlab-ssh.wikimedia.org:toolforge-repos/svgtranslate.git
+    tacp-gadget:
+      type: github
+      branch: main
+      pull-branch: translatewiki
+      url: https://github.com/songnguxyz/tacp-gadget.git
+      url|export: git@github.com:songnguxyz/tacp-gadget.git
     video2commons:
       type: github
       url: https://github.com/toolforge/video2commons.git

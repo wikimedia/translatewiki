@@ -1,0 +1,26 @@
+---
+BASIC:
+  id: tacp
+  label: The Amazing Command Palette
+  icon: wiki://TACP_mark.svg
+  description: "{{Special:MyLanguage/Translations:Group descriptions/tacp/en}}"
+  namespace: NS_WIKIMEDIA
+  class: FileBasedMessageGroup
+  support:
+    url: https://github.com/songnguxyz/tacp-gadget/issues/new
+    params:
+      title: Translation issue with message %MESSAGE%
+      body: "\n\nURL: %MESSAGE_URL%"
+
+FILES:
+  format: Json
+  sourcePattern: "%GROUPROOT%/tacp-gadget/i18n/%CODE%.json"
+
+VALIDATORS:
+  - id: MediaWikiParameter
+    insertable: true
+    enforce: true
+  - id: MediaWikiPlural
+    enforce: true
+  - id: BraceBalance
+    enforce: true
