@@ -1,0 +1,32 @@
+---
+BASIC:
+  id: quina-barra
+  label: Quina Barra!
+  icon: wiki://Quina_Barra_logo.svg
+  description: "{{Special:MyLanguage/Translations:Group descriptions/quina-barra/en}}"
+  namespace: NS_PROJECTS
+  class: FileBasedMessageGroup
+  support:
+    url: https://github.com/PepPepet/quina-barra/issues/new
+    params:
+      title: Translation issue with message %MESSAGE%
+      body: "\n\nURL: %MESSAGE_URL%"
+
+MANGLER:
+  class: StringMatcher
+  prefix: quina-barra-
+  patterns:
+    - "*"
+
+FILES:
+  format: Json
+  sourcePattern: "%GROUPROOT%/quina-barra/src/textos/%CODE%.json"
+
+VALIDATORS:
+  - id: MediaWikiParameter
+    insertable: true
+    enforce: true
+  - id: MediaWikiPlural
+    enforce: true
+  - id: BraceBalance
+    enforce: true

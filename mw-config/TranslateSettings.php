@@ -617,3 +617,4 @@ wfAddNamespace( 1288, 'Projects' );
 $wgTranslateGroupFiles[] = "$GROUPS/Projects/DCWCertificatePortal.yaml";
 $wgTranslateGroupFiles[] = "$GROUPS/Projects/OpenHistoricalMap.yaml";
 $wgTranslateGroupFiles[] = "$GROUPS/Projects/NemoWeb.yaml";
+$wgTranslateGroupFiles[] = "$GROUPS/Projects/QuinaBarra.yaml";

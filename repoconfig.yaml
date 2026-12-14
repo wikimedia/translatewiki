@@ -1145,6 +1145,15 @@ pywikibot:
       url: https://gerrit.wikimedia.org/r/pywikibot/i18n
       url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/pywikibot/i18n
 
+quina-barra:
+  group: quina-barra
+  repos:
+    quina-barra:
+      type: github
+      branch: main
+      url: https://github.com/PepPepet/quina-barra.git
+      url|export: git@github.com:PepPepet/quina-barra.git
+
 swviewer:
   group: swviewer
   repos:
