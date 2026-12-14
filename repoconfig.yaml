@@ -1360,6 +1360,7 @@ wikimedia-misc-tools:
     - cite-unseen
     - code2code-search
     - copyvios
+    - cradle-gadget
     - croptool2
     - dcw-certificate-portal
     - dustpan
@@ -1448,6 +1449,11 @@ wikimedia-misc-tools:
       branch: main
       url: https://github.com/earwig/copyvios.git
       url|export: git@github.com:earwig/copyvios.git
+    cradle-gadget:
+      type: github
+      branch: main
+      url: https://github.com/danielyepezgarces/cradle-gadget.git
+      url|export: git@github.com:danielyepezgarces/cradle-gadget.git
     croptool2:
       type: github
       branch: main

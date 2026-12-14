@@ -1,0 +1,38 @@
+---
+BASIC:
+  id: cradle-gadget
+  label: Cradle-gadget
+  description: "{{Special:MyLanguage/Translations:Group descriptions/cradle-gadget/en}}"
+  namespace: NS_WIKIMEDIA
+  class: FileBasedMessageGroup
+  support:
+    url: https://www.wikidata.org/wiki/Wikidata_talk:Cradle-gadget
+    params:
+      action: edit
+      section: new
+      preloadtitle: Translation issue with message %MESSAGE%
+
+MANGLER:
+  class: StringMatcher
+  prefix: cradle-gadget-
+  patterns:
+    - "*"
+
+FILES:
+  format: Json
+  sourcePattern: "%GROUPROOT%/cradle-gadget/translatewiki/%CODE%.json"
+
+VALIDATORS:
+  - id: MediaWikiParameter
+    insertable: true
+    enforce: true
+  - id: MediaWikiPlural
+    enforce: true
+  - id: MediaWikiLink
+  - id: BraceBalance
+    enforce: true
+  # Matches ShEx fragments like @<SubShape>, xsd:dateTime, rdf:langString, geo:wktLiteral, wdt:P31
+  - id: InsertableRegex
+    insertable: true
+    enforce: false
+    params: /@<[A-Za-z]+>|\b(?:xsd|rdf|geo|wdt):[A-Za-z0-9]+/
