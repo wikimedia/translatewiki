@@ -28,6 +28,16 @@ VALIDATORS:
     insertable: true
     enforce: true
   - id: MediaWikiPlural
+  # toolforge_i18n needs links in the form [$1 text]. The text must not
+  # contain brackets or braces.
+  - id: InsertableRegex
+    enforce: true
+    insertable: true
+    params:
+      regex: '/(?<start>\[\$[1-9][0-9]* )(?=[^\[\]{}]+\])/'
+      display: '$start...]'
+      pre: '$start'
+      post: ']'
 
 INSERTABLES:
   - class: HtmlTagInsertablesSuggester

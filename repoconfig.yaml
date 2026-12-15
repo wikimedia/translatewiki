@@ -1447,6 +1447,7 @@ wikimedia-misc-tools:
     copyvios:
       type: github
       branch: main
+      pull-branch: translatewiki
       url: https://github.com/earwig/copyvios.git
       url|export: git@github.com:earwig/copyvios.git
     cradle-gadget:
