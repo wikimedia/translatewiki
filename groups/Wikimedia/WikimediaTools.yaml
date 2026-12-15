@@ -292,7 +292,7 @@ BASIC:
   class: FileBasedMessageGroup
   namespace: NS_WIKIMEDIA
   support:
-    url: https://github.com/hatnote/montage/issues
+    url: https://github.com/hatnote/montage/issues/new
     params:
       title: Translation issue with message %MESSAGE%
       body: "\n\nURL: %MESSAGE_URL%"

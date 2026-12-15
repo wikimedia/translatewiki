@@ -4,7 +4,7 @@ TEMPLATE:
     namespace: NS_WIKIMEDIA
     class: FileBasedMessageGroup
     support:
-      url: https://github.com/danielyepezgarces/pollaris/issues
+      url: https://github.com/danielyepezgarces/pollaris/issues/new
       params:
         title: Translation issue with message %MESSAGE%
         body: "\n\nURL: %MESSAGE_URL%"

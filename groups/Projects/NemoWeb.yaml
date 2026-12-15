@@ -7,7 +7,7 @@ BASIC:
   namespace: NS_PROJECTS
   class: FileBasedMessageGroup
   support:
-    url: https://github.com/knowsys/nemo-web/issues
+    url: https://github.com/knowsys/nemo-web/issues/new
     params:
       title: Translation issue with message %MESSAGE%
       body: "\n\nURL: %MESSAGE_URL%"

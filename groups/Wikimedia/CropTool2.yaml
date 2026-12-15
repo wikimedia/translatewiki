@@ -7,7 +7,7 @@ BASIC:
   namespace: NS_WIKIMEDIA
   class: FileBasedMessageGroup
   support:
-    url: https://github.com/wpmed/croptool2/issues
+    url: https://github.com/wpmed/croptool2/issues/new
     params:
       title: Translation issue with message %MESSAGE%
       body: "\n\nMessage URL: %MESSAGE_URL%"

@@ -6,7 +6,7 @@ BASIC:
   namespace: NS_WIKIMEDIA
   class: FileBasedMessageGroup
   support:
-    url: https://github.com/earwig/copyvios/issues
+    url: https://github.com/earwig/copyvios/issues/new
     params:
       title: Translation issue with message %MESSAGE%
       body: "\n\nURL: %MESSAGE_URL%"

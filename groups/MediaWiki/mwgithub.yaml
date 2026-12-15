@@ -754,7 +754,7 @@ BASIC:
   label: Wikibase RDF
   description: "{{Special:MyLanguage/MediaWiki:Wikibase-rdf-description/en}}"
   support:
-    url: https://github.com/ProfessionalWiki/WikibaseRDF/issues
+    url: https://github.com/ProfessionalWiki/WikibaseRDF/issues/new
     params:
       title: Translation issue with message %MESSAGE%
       body: "\n\nURL: %MESSAGE_URL%"
@@ -1715,7 +1715,7 @@ BASIC:
   label: Thumbro
   description: "{{Special:MyLanguage/MediaWiki:thumbro-desc/en}}"
   support:
-    url: https://github.com/StarCitizenTools/mediawiki-extensions-Thumbro/issues
+    url: https://github.com/StarCitizenTools/mediawiki-extensions-Thumbro/issues/new
     params:
       title: Translation issue with message %MESSAGE%
       body: "\n\nURL: %MESSAGE_URL%"
@@ -1731,7 +1731,7 @@ BASIC:
   description: "{{Special:MyLanguage/MediaWiki:themetoggle-desc/en}}"
   namespace: NS_MEDIAWIKI
   support:
-    url: https://github.com/alex4401/mediawiki-extensions-ThemeToggle/issues
+    url: https://github.com/alex4401/mediawiki-extensions-ThemeToggle/issues/new
     params:
       title: Translation issue with message %MESSAGE%
       body: "\n\nURL: %MESSAGE_URL%"

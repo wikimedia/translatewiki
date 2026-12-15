@@ -7,7 +7,7 @@ BASIC:
   namespace: NS_PROJECTS
   class: FileBasedMessageGroup
   support:
-    url: https://github.com/Deoband-Community-Wikimedia/dcw-certificate-portal/issues
+    url: https://github.com/Deoband-Community-Wikimedia/dcw-certificate-portal/issues/new
     params:
       title: Translation issue with message %MESSAGE%
       body: "\n\nURL: %MESSAGE_URL%"
