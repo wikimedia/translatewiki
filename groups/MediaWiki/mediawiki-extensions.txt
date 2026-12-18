@@ -1938,6 +1938,7 @@ aliasfile = InviteSignup/InviteSignup.alias.php
 IP Info
 optional = ipinfo-value-ipversion-ipv4, ipinfo-value-ipversion-ipv6
 optional = ipinfo-property-label-asn
+optional = ipinfo-property-value-location-nested
 
 IP Reputation
 
