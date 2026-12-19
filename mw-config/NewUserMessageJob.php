@@ -2,9 +2,11 @@
 declare( strict_types = 1 );
 
 use MediaWiki\CommentStore\CommentStoreComment;
+use MediaWiki\Content\ContentHandler;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\Page\WikiPageFactory;
 use MediaWiki\Revision\SlotRecord;
+use MediaWiki\User\User;
 use MediaWiki\User\UserFactory;
 
 /**

@@ -1,6 +1,7 @@
 <?php
 
 use MediaWiki\RCFeed\UDPRCFeedEngine;
+use MediaWiki\User\User;
 
 /**
  * Performance etc.
