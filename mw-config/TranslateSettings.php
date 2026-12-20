@@ -1,5 +1,8 @@
 <?php
 
+use MediaWiki\Extension\Translate\MessageGroupConfiguration\PremadeIntuitionTextdomains;
+use MediaWiki\Extension\Translate\MessageGroupConfiguration\PremadeMediaWikiExtensionGroups;
+
 require_once __DIR__ . '/AssistantLanguageSettings.php';
 require_once __DIR__ . '/LanguageSettings.php';
 
