@@ -15,6 +15,11 @@ declare( strict_types = 1 );
 
 const REPOCONFIG_FILE = 'repoconfig.yaml';
 const GROUP_DEFINITION_DIRECTORY = 'groups';
+const FORGE_HOSTS = [
+	'github' => [ 'github.com' ],
+	'gitlab' => [ 'gitlab.com', 'gitlab.wikimedia.org', 'gitlab-ssh.wikimedia.org' ],
+	'wmgerrit' => [ 'gerrit.wikimedia.org' ],
+];
 
 $repoConfig = yaml_parse_file( REPOCONFIG_FILE );
 $projects = $repoConfig;
@@ -24,6 +29,7 @@ $groupClasses = loadGroupClasses( GROUP_DEFINITION_DIRECTORY );
 $problems = array_merge(
 	checkGroupPatterns( $projects, $groupClasses ),
 	checkGroupsInSeveralProjects( $projects, $groupClasses ),
+	checkRepositoryTypes( $projects ),
 );
 
 if ( $problems === [] ) {
@@ -107,6 +113,39 @@ function getProjectsOfGroup( array $projects, string $groupId ): array {
 }
 
 /**
+ * Gets the repositories of all projects. This skips the projects that make
+ * their list of repositories with "@generator".
+ *
+ * @return array[] A list of [ project name, repository name, repository configuration ]
+ */
+function getRepositories( array $projects ): array {
+	$repositories = [];
+	foreach ( $projects as $projectName => $project ) {
+		if ( isset( $project['repos']['@generator'] ) ) {
+			continue;
+		}
+		foreach ( $project['repos'] as $repositoryName => $repository ) {
+			$repositories[] = [ $projectName, $repositoryName, $repository ];
+		}
+	}
+	return $repositories;
+}
+
+/** @return array<string,string> The URL of each URL key, for example "url|export" */
+function getUrls( array $repository ): array {
+	return array_filter(
+		$repository,
+		static fn ( $key ) => preg_match( '/^url(\|.+)?$/', (string)$key ) === 1,
+		ARRAY_FILTER_USE_KEY
+	);
+}
+
+function getUrlHost( string $url ): string {
+	preg_match( '~^(?:[a-z+]+://)?(?:[^@/]+@)?([^:/]+)~', $url, $matches );
+	return $matches[1] ?? '';
+}
+
+/**
  * Each group pattern of a project must match a message group. A pattern that
  * matches no group exports nothing.
  */
@@ -142,6 +181,28 @@ function checkGroupsInSeveralProjects( array $projects, array $groupClasses ): a
 		if ( count( $projectNames ) > 1 ) {
 			$problems[] = "Message group \"$groupId\" is in more than one project: " .
 				implode( ', ', $projectNames ) . '.';
+		}
+	}
+	return $problems;
+}
+
+/**
+ * The type of a repository must agree with the host of its URLs. repong uses
+ * the type to select the API for pull requests and merge requests.
+ */
+function checkRepositoryTypes( array $projects ): array {
+	$problems = [];
+	foreach ( getRepositories( $projects ) as [ $projectName, $repositoryName, $repository ] ) {
+		$expectedHosts = FORGE_HOSTS[$repository['type']] ?? null;
+		if ( $expectedHosts === null ) {
+			continue;
+		}
+		foreach ( getUrls( $repository ) as $urlKey => $url ) {
+			$host = getUrlHost( $url );
+			if ( !in_array( $host, $expectedHosts, true ) ) {
+				$problems[] = "$projectName/$repositoryName: The type is \"{$repository['type']}\", " .
+					"but \"$urlKey\" points to $host.";
+			}
 		}
 	}
 	return $problems;

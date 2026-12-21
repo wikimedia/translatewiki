@@ -1482,7 +1482,7 @@ wikimedia-misc-tools:
       url: https://github.com/RIFAT712/feather-lite.git
       url|export: git@github.com:RIFAT712/feather-lite.git
     fermi:
-      type: github
+      type: git
       branch: main
       url: https://codeberg.org/MelodyChat/Fermi.git
       url|export: git@codeberg.org:MelodyChat/Fermi.git
