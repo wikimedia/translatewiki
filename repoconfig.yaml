@@ -557,7 +557,7 @@ mwgithub:
     mwgithub/wiki-gg-oss/mediawiki-extensions-DataMaps:
       type: github
       branch: main
-      url: https://github.com/wiki-gg-oss/mediawiki-extensions-DataMaps
+      url: https://github.com/wiki-gg-oss/mediawiki-extensions-DataMaps.git
       url|export: git@github.com:wiki-gg-oss/mediawiki-extensions-DataMaps.git
     mwgithub/wiki-gg-oss/mediawiki-extensions-ThemeToggle:
       type: github
@@ -650,7 +650,7 @@ mwgithub:
       url|export: git@github.com:lingua-libre/BlueLL.git
     mwgithub/lingua-libre/RecordWizard:
       type: github
-      url: https://github.com/lingua-libre/RecordWizard
+      url: https://github.com/lingua-libre/RecordWizard.git
       url|export: git@github.com:lingua-libre/RecordWizard.git
     mwgithub/miraheze/CreateWiki:
       type: github
@@ -1291,7 +1291,7 @@ wikidocumentaries:
     Wikidocumentaries/wikidocumentaries-ui:
       type: github
       url: https://github.com/Wikidocumentaries/wikidocumentaries-ui.git
-      url|export: git@github.com:Wikidocumentaries/wikidocumentaries-ui
+      url|export: git@github.com:Wikidocumentaries/wikidocumentaries-ui.git
 
 wikiedudashboard:
   group: wikiedudashboard
@@ -1732,7 +1732,7 @@ wikimedia-tools:
       url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/labs/tools/Isa
     wikimedia-tools/luthor:
       type: gitlab
-      url: https://gitlab.wikimedia.org/toolforge-repos/luthor
+      url: https://gitlab.wikimedia.org/toolforge-repos/luthor.git
       branch: master
       url|export: git@gitlab-ssh.wikimedia.org:toolforge-repos/luthor.git
     wikimedia-tools/map-of-monuments:
@@ -1753,7 +1753,7 @@ wikimedia-tools:
       url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/labs/tools/qrcode-generator
     wikimedia-tools/videocuttool:
       type: gitlab
-      url: https://gitlab.wikimedia.org/cloudvps-repos/videocuttool/VideoCutTool
+      url: https://gitlab.wikimedia.org/cloudvps-repos/videocuttool/VideoCutTool.git
       url|export: git@gitlab-ssh.wikimedia.org:cloudvps-repos/videocuttool/VideoCutTool.git
     wikimedia-tools/watch-translations:
       type: wmgerrit
