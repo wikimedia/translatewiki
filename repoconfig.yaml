@@ -93,7 +93,6 @@ etherpad-lite:
       url|export: git@github.com:ether/ep_desktop_notifications.git
     ether/ep_embedmedia:
       type: github
-      branch: master
       url: https://github.com/ether/ep_embedmedia.git
       url|export: git@github.com:ether/ep_embedmedia.git
     ether/ep_font_color:
@@ -645,7 +644,6 @@ mwgithub:
       url|export: git@github.com:librewiki/liberty-skin.git
     mwgithub/lingua-libre/BlueLL:
       type: github
-      branch: master
       url: https://github.com/lingua-libre/BlueLL.git
       url|export: git@github.com:lingua-libre/BlueLL.git
     mwgithub/lingua-libre/RecordWizard:
@@ -1733,7 +1731,6 @@ wikimedia-tools:
     wikimedia-tools/luthor:
       type: gitlab
       url: https://gitlab.wikimedia.org/toolforge-repos/luthor.git
-      branch: master
       url|export: git@gitlab-ssh.wikimedia.org:toolforge-repos/luthor.git
     wikimedia-tools/map-of-monuments:
       type: wmgerrit
@@ -1816,7 +1813,6 @@ wikipedia-library:
   repos:
     WikipediaLibrary/TWLight:
       type: github
-      branch: master
       url: https://github.com/WikipediaLibrary/TWLight.git
       url|export: git@github.com:WikipediaLibrary/TWLight.git
 
