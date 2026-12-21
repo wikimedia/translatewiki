@@ -23,6 +23,7 @@ $groupClasses = loadGroupClasses( GROUP_DEFINITION_DIRECTORY );
 
 $problems = array_merge(
 	checkGroupPatterns( $projects, $groupClasses ),
+	checkGroupsInSeveralProjects( $projects, $groupClasses ),
 );
 
 if ( $problems === [] ) {
@@ -91,6 +92,20 @@ function matchesGroupPattern( string $pattern, string $groupId ): bool {
 	return preg_match( "/^$regex$/", $groupId ) === 1;
 }
 
+/** @return string[] The names of the projects that export the message group */
+function getProjectsOfGroup( array $projects, string $groupId ): array {
+	$projectNames = [];
+	foreach ( $projects as $projectName => $project ) {
+		foreach ( getGroupPatterns( $project ) as $pattern ) {
+			if ( matchesGroupPattern( $pattern, $groupId ) ) {
+				$projectNames[] = $projectName;
+				break;
+			}
+		}
+	}
+	return $projectNames;
+}
+
 /**
  * Each group pattern of a project must match a message group. A pattern that
  * matches no group exports nothing.
@@ -106,6 +121,27 @@ function checkGroupPatterns( array $projects, array $groupClasses ): array {
 			if ( $matchingGroupIds === [] ) {
 				$problems[] = "$projectName: The group pattern \"$pattern\" matches no message group.";
 			}
+		}
+	}
+	return $problems;
+}
+
+/**
+ * Each exportable message group must be in one project only. All projects use
+ * the same directory for their checkouts. Thus, each project that contains a
+ * group writes the files of the group into the same checkout. Only the project
+ * of the checkout commits these files.
+ */
+function checkGroupsInSeveralProjects( array $projects, array $groupClasses ): array {
+	$problems = [];
+	foreach ( $groupClasses as $groupId => $groupClass ) {
+		if ( $groupClass !== 'FileBasedMessageGroup' ) {
+			continue;
+		}
+		$projectNames = getProjectsOfGroup( $projects, (string)$groupId );
+		if ( count( $projectNames ) > 1 ) {
+			$problems[] = "Message group \"$groupId\" is in more than one project: " .
+				implode( ', ', $projectNames ) . '.';
 		}
 	}
 	return $problems;

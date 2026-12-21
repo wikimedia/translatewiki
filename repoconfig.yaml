@@ -1266,8 +1266,9 @@ wikiblame:
 
 wikidata:
   group:
-    - wikidata-*
     - cita
+    - wikidata-query-builder
+    - wikidata-query-gui
   repos:
     cita:
       type: github
