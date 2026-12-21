@@ -1021,7 +1021,6 @@ mwgitlab:
     - ady
   group:
     - mwgitlab-*
-    - mwgitlabskin-*
   repos:
     mwgitlab/nonsensopedia/ratepage:
       type: gitlab

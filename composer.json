@@ -13,7 +13,8 @@
 			"@php validate-bash.php",
 			"@phpcs",
 			"@php validate-yaml.php groups puppet/hiera.yaml puppet/data",
-			"@php validate-repoconfig.php"
+			"@php validate-repoconfig.php",
+			"@php validate-repoconfig-consistency.php"
 		],
 		"phpcs": "phpcs -sp --cache"
 	},
