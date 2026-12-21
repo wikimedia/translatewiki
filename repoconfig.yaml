@@ -178,14 +178,6 @@ fudforum:
       url: https://github.com/fudforum/FUDforum.git
       url|export: git@github.com:fudforum/FUDforum.git
 
-huggle:
-  group: huggle
-  repos:
-    huggle:
-      type: github
-      url: https://github.com/huggle/huggle3-qt-lx.git
-      url|export: git@github.com:huggle/huggle3-qt-lx.git
-
 hiruwiki:
   group: hiruwiki
   repos:
@@ -194,6 +186,14 @@ hiruwiki:
       branch: main
       url: https://github.com/ItsNyoty/Hiruwiki.git
       url|export: git@github.com:ItsNyoty/Hiruwiki.git
+
+huggle:
+  group: huggle
+  repos:
+    huggle:
+      type: github
+      url: https://github.com/huggle/huggle3-qt-lx.git
+      url|export: git@github.com:huggle/huggle3-qt-lx.git
 
 intuition:
   group: tsint-*
@@ -1302,23 +1302,6 @@ wikiedudashboard:
       url: https://github.com/WikiEducationFoundation/WikiEduDashboard.git
       url|export: git@github.com:WikiEducationFoundation/WikiEduDashboard.git
 
-wikimedia-misc-projects:
-  always-export-languages: en-gb
-  group:
-    - wikimedia-developer-portal
-    - internetarchivebot
-  auto-merge: wikimedia/developer-portal
-  repos:
-    wikimedia-developer-portal:
-      type: wmgerrit
-      branch: main
-      url: https://gerrit.wikimedia.org/r/wikimedia/developer-portal
-      url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/wikimedia/developer-portal
-    internetarchivebot:
-      type: github
-      url: https://github.com/internetarchive/internetarchivebot.git
-      url|export: git@github.com:internetarchive/internetarchivebot.git
-
 wikimedia-github:
   group:
     - copypatrol
@@ -1351,6 +1334,23 @@ wikimedia-mailman-templates:
       type: wmgerrit
       url: https://gerrit.wikimedia.org/r/operations/software/mailman-templates
       url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/operations/software/mailman-templates
+
+wikimedia-misc-projects:
+  always-export-languages: en-gb
+  group:
+    - wikimedia-developer-portal
+    - internetarchivebot
+  auto-merge: wikimedia/developer-portal
+  repos:
+    wikimedia-developer-portal:
+      type: wmgerrit
+      branch: main
+      url: https://gerrit.wikimedia.org/r/wikimedia/developer-portal
+      url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/wikimedia/developer-portal
+    internetarchivebot:
+      type: github
+      url: https://github.com/internetarchive/internetarchivebot.git
+      url|export: git@github.com:internetarchive/internetarchivebot.git
 
 wikimedia-misc-tools:
   group:
