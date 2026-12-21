@@ -1312,7 +1312,7 @@ wikimedia-misc-projects:
     wikimedia-developer-portal:
       type: wmgerrit
       branch: main
-      url: https://gerrit.wikimedia.org/r/wikimedia/developer-portal/
+      url: https://gerrit.wikimedia.org/r/wikimedia/developer-portal
       url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/wikimedia/developer-portal
     internetarchivebot:
       type: github
@@ -1704,7 +1704,7 @@ wikimedia-tools:
       url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/labs/tools/bookreader
     wikimedia-tools/commons-mass-description:
       type: wmgerrit
-      url: https://gerrit.wikimedia.org/r/p/labs/tools/commons-mass-description
+      url: https://gerrit.wikimedia.org/r/labs/tools/commons-mass-description
       url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/labs/tools/commons-mass-description
     wikimedia-tools/campwiz-frontend:
       type: github
@@ -1766,7 +1766,7 @@ wikimedia-tools:
       url|export: git@gitlab-ssh.wikimedia.org:toolforge-repos/wdlocator.git
     wikimedia-tools/weapon-of-mass-description:
       type: wmgerrit
-      url: https://gerrit.wikimedia.org/r/p/labs/tools/weapon-of-mass-description
+      url: https://gerrit.wikimedia.org/r/labs/tools/weapon-of-mass-description
       url|export: ssh://l10n-bot@gerrit.wikimedia.org:29418/labs/tools/weapon-of-mass-description
     wikimedia-tools/wikicurricula-boilerplate:
       type: github
