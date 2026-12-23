@@ -30,6 +30,7 @@ $problems = array_merge(
 	checkGroupPatterns( $projects, $groupClasses ),
 	checkGroupsInSeveralProjects( $projects, $groupClasses ),
 	checkRepositoryTypes( $projects ),
+	checkGroupsWithoutProject( $projects, $groupClasses ),
 );
 
 if ( $problems === [] ) {
@@ -203,6 +204,23 @@ function checkRepositoryTypes( array $projects ): array {
 				$problems[] = "$projectName/$repositoryName: The type is \"{$repository['type']}\", " .
 					"but \"$urlKey\" points to $host.";
 			}
+		}
+	}
+	return $problems;
+}
+
+/**
+ * Each exportable message group must be in a project. If no project contains
+ * the group, repong does not export its translations.
+ */
+function checkGroupsWithoutProject( array $projects, array $groupClasses ): array {
+	$problems = [];
+	foreach ( $groupClasses as $groupId => $groupClass ) {
+		if ( $groupClass !== 'FileBasedMessageGroup' ) {
+			continue;
+		}
+		if ( getProjectsOfGroup( $projects, (string)$groupId ) === [] ) {
+			$problems[] = "Message group \"$groupId\" is in no project.";
 		}
 	}
 	return $problems;
