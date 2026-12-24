@@ -81,7 +81,6 @@ wikimedia-developers
 wm-codeofconduct
 wikimedia-statslink
 wikimedia-cookiestatement
-mobile-frontend-main-page-button
 mobile-frontend-random-button
 mobile-frontend-main-menu-login
 mobile-frontend-main-menu-nearby
