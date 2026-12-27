@@ -25,6 +25,7 @@ class repong::autobackport (
 
   # supported till December 2026
   repong::autobackport_mediawiki_timer { 'REL1_45':
+    active => false,
     branch => 'REL1_45',
     when   => 'Thu 04:30:00 UTC',
   }
