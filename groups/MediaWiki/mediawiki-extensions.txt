@@ -2072,6 +2072,7 @@ Link Target
 
 Linked Wiki
 optional = linkedwiki-date
+optional = linkedwiki-specialsparqlquery html, linkedwiki-specialsparqlquery javascript
 
 Linter - User interface
 id = ext-linter-user
