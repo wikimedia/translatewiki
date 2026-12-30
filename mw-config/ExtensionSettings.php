@@ -256,9 +256,6 @@ $wgHooks['LiquidThreadsIsLqtPage'][] = static function ( \MediaWiki\Title\Title 
 	}
 };
 
-// Linter extension requires this to produce results.
-$wgParsoidSettings[ 'linting' ] = true;
-
 wfLoadExtension( 'BounceHandler' );
 $wgVERPsecret = $privVERPsecret;
 $wgBounceHandlerUnconfirmUsers = true;
